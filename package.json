@@ -1,0 +1,10 @@
+{
+  "name": "example-javascript-pnpm-workspaces",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Bomly smoke fixture: pnpm workspace with a root dependency and two members sharing a vulnerable transitive dependency.",
+  "license": "MIT",
+  "dependencies": {
+    "ms": "2.1.3"
+  }
+}

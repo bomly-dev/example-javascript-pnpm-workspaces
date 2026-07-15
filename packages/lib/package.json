@@ -1,0 +1,9 @@
+{
+  "name": "lib",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "minimist": "1.2.5",
+    "lodash": "4.17.20"
+  }
+}
