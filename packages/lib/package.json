@@ -4,6 +4,7 @@
   "license": "MIT",
   "dependencies": {
     "minimist": "1.2.5",
-    "lodash": "4.17.20"
+    "lodash": "4.17.20",
+    "marked": "0.3.19"
   }
 }
